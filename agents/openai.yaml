@@ -1,0 +1,4 @@
+interface:
+  display_name: "ST Auditor"
+  short_description: "Audit SillyTavern extensions and verify fixes"
+  default_prompt: "Use $st-auditor to audit the selected SillyTavern extension without changing its source."
